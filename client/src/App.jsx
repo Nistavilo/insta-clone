@@ -17,7 +17,7 @@ function App() {
         <Route path="/login" element = {<InstaRegister/>} />
        </Routes>
     </BrowserRouter>
-  );
+  );rred
 }
 
 export default App;
